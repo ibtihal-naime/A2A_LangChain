@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+httpx
+python-dotenv
+
+langchain
+langchain-openai
+
+# optionnel (si tu veux une recherche plus propre plus tard)
+# duckduckgo-search
